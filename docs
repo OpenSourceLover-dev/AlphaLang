@@ -1,0 +1,26 @@
+1. Sigma = true;
+2. Beta = false;
+3. Alpha = int;
+4. SPIT_FAX = cout & endl;
+5. Ohio = std::string
+6. 6_7 = nullptr: NULL is depreacted    :( >
+7. TungTungTungSahur = main
+8. Hai = float
+
+-------1------
+isOrange = Sigma;
+
+-------2------
+                                          
+isBlue = Beta;
+
+
+
+------3------
+
+Alpha pie = 3;
+
+------4-------
+SPIT_FAX(isOrange); //will return True (Sigma)
+
+------5------
